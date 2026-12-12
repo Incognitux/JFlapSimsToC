@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--Created with JFLAP 7.1.--><structure>
+    <type>moore</type>
+    <automaton>
+        <!--The list of states.-->
+        <state id="0" name="OFF">
+            <x>300.0</x>
+            <y>380.0</y>
+            <initial/>
+            <output>0</output>
+        </state>
+        <state id="1" name="LOW">
+            <x>620.0</x>
+            <y>220.0</y>
+            <output>1</output>
+        </state>
+        <state id="2" name="MEDIUM">
+            <x>940.0</x>
+            <y>380.0</y>
+            <output>2</output>
+        </state>
+        <state id="3" name="HIGH">
+            <x>620.0</x>
+            <y>540.0</y>
+            <output>3</output>
+        </state>
+        <!--The list of transitions.-->
+        <transition>
+            <from>0</from>
+            <to>1</to>
+            <read>t</read>
+            <transout>1</transout>
+        </transition>
+        <transition>
+            <from>2</from>
+            <to>3</to>
+            <read>t</read>
+            <transout>3</transout>
+        </transition>
+        <transition>
+            <from>3</from>
+            <to>0</to>
+            <read>t</read>
+            <transout>0</transout>
+        </transition>
+        <transition>
+            <from>1</from>
+            <to>2</to>
+            <read>t</read>
+            <transout>2</transout>
+        </transition>
+    </automaton>
+</structure>
